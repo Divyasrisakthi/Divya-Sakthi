@@ -55,22 +55,12 @@ My career goal is to become a professional Frontend Developer, explore emerging 
 
 ## 🚀 Projects
 
-### 1. Personal Portfolio Website
-- Developing a personal portfolio using HTML, CSS, and JavaScript.
-- Showcasing my skills, projects, and professional information.
-- Focusing on responsive design and user-friendly navigation.
-
-### 2. Digital Voltmeter Using Arduino
-- Developed a digital voltmeter using Arduino Uno.
-- Used a 16×2 LCD to display voltage readings.
-- Gained practical experience in electronics and microcontroller programming.
-
-### 3. Temperature Monitoring System
+### 1. Temperature Monitoring System
 - Built a temperature monitoring system using Arduino and LM35 sensor.
 - Displayed temperature readings on an LCD.
 - Learned about hardware connections and embedded systems.
 
-### 4. Hotel Booking Website
+### 2. Hotel Booking Website
 - Explored the development of a hotel booking website.
 - Used HTML, CSS, JavaScript, Flask, and MySQL.
 - Focused on room searching, booking, and database management.
@@ -80,7 +70,6 @@ My career goal is to become a professional Frontend Developer, explore emerging 
 ## 📚 Currently Learning
 
 - Frontend Web Development
-- JavaScript Programming
 - Responsive Web Design
 - Git and GitHub
 - Software Development
@@ -100,9 +89,8 @@ My career goal is to become a professional Frontend Developer, explore emerging 
 
 ## 🤝 Connect With Me
 
-- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com)
-- **GitHub:** [My GitHub Profile](https://github.com/)
-- **Portfolio:** Coming Soon!
+- **LinkedIn:**(https://www.linkedin.com/in/divyasri-sakthi/)
+- **GitHub:** (https://github.com/Divyasrisakthi)
 
 ---
 
@@ -111,14 +99,14 @@ My career goal is to become a professional Frontend Developer, explore emerging 
 - ✈️ Travelling
 - 📖 Reading Stories
 - 💡 Exploring New Ideas
-- 🏐 Sports and Volleyball
+- 🏐 Sports Throwball and Volleyball
 - 💻 Learning New Technologies
 
 ---
 
 ## 💬 My Motto
 
-**"Learn. Code. Create. Innovate. Repeat."**
+**"Explore.Design.Develop"**
 
 ⭐ Thank you for visiting my GitHub profile!
 
